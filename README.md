@@ -61,9 +61,28 @@ An individual SQL analytics project using Microsoft AdventureWorks sample databa
 
 [View Project](https://github.com/AmirKargarArt/AdventureWorks_SQL_Analysis)
 
+
+### Power BI Sales & Business Performance Analytics
+
+An individual business intelligence case study focused on sales, profitability, customer behavior, product performance, and budget variance.
+
+- Five analytical report pages and a custom tooltip
+- Executive KPI reporting
+- Interactive dashboards and filters
+- Data modeling and table relationships
+- DAX measures and time intelligence
+- Sales and profitability analysis
+- Business insights and analytical limitations
+
+**Technologies:** Power BI, DAX, Power Query, Data Modeling
+
+[![Power BI Dashboard](https://raw.githubusercontent.com/AmirKargarArt/PowerBI_Sales_Analytics/main/screenshots/01_overview.png)](https://github.com/AmirKargarArt/PowerBI_Sales_Analytics)
+
+[View Project & Documentation](https://github.com/AmirKargarArt/PowerBI_Sales_Analytics)
+
+
 ## Portfolio in Development
 
-- Power BI Sales & Business Performance Analytics
 - Human Resources Analytics
 - Excel Cinema Ticket Sales Analysis
 
