@@ -45,9 +45,24 @@ An end-to-end team-based data analysis project addressing 27 analytical question
 
 [View Project](https://github.com/AmirKargarArt/Tennis_Analysis)
 
+
+### AdventureWorks SQL Analysis
+
+An individual SQL analytics project using Microsoft AdventureWorks sample databases.
+
+- Customer and sales analysis
+- Product performance analysis
+- SQL Joins and Aggregations
+- Common Table Expressions (CTEs)
+- Window Functions
+- Data Grain and Analytical Limitations
+
+**Technologies:** SQL Server, T-SQL, SSMS
+
+[View Project](https://github.com/AmirKargarArt/AdventureWorks_SQL_Analysis)
+
 ## Portfolio in Development
 
-- AdventureWorks SQL Analysis
 - Power BI Sales & Business Performance Analytics
 - Human Resources Analytics
 - Excel Cinema Ticket Sales Analysis
