@@ -45,7 +45,6 @@ An end-to-end team-based data analysis project addressing 27 analytical question
 
 [View Project](https://github.com/AmirKargarArt/Tennis_Analysis)
 
-
 ### AdventureWorks SQL Analysis
 
 An individual SQL analytics project using Microsoft AdventureWorks sample databases.
@@ -60,7 +59,6 @@ An individual SQL analytics project using Microsoft AdventureWorks sample databa
 **Technologies:** SQL Server, T-SQL, SSMS
 
 [View Project](https://github.com/AmirKargarArt/AdventureWorks_SQL_Analysis)
-
 
 ### Power BI Sales & Business Performance Analytics
 
@@ -80,7 +78,6 @@ An individual business intelligence case study focused on sales, profitability, 
 
 [View Project & Documentation](https://github.com/AmirKargarArt/PowerBI_Sales_Analytics)
 
-
 ## Portfolio in Development
 
 - Human Resources Analytics
@@ -94,6 +91,5 @@ Business Problem → Data Understanding → Data Cleaning → Data Validation �
 
 [LinkedIn](https://www.linkedin.com/in/amir-kargar/)
 
----
 
 Turning data into meaningful insights and actionable decisions.
